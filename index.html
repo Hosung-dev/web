@@ -314,7 +314,8 @@
                     if (masterData[item.start_time]) {
                         masterData[item.start_time][idx] = {
                             status: item.use_yn === "N" ? "가능" : "완료",
-                            url: `https://yeyak.guc.or.kr/fmcs/11?facilities_type=T&base_date=${rawDate}&rent_type=1001&center=GIMPO02&part=${court.partCode}&place=${court.code}#regist_list`
+                            //url: `https://yeyak.guc.or.kr/fmcs/11?facilities_type=T&base_date=${rawDate}&rent_type=1001&center=GIMPO02&part=${court.partCode}&place=${court.code}#regist_list`
+                            url: `https://yeyak.guc.or.kr/fmcs/11`
                         };
                     }
                 });
